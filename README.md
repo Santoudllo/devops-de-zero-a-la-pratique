@@ -74,8 +74,8 @@ Les travaux pratiques nécessitent un ordinateur capable d'exécuter un environn
 ### Partie III – Industrialisation et CI/CD
 
 10. Comprendre les pipelines CI/CD
-11. Automatiser avec GitHub Actions
-12. Jenkins et SonarQube
+11. Automatiser les déploiements avec GitLab CI/CD
+12. Jenkins et SonarQube : intégration continue et qualité du code
 
 ### Partie IV – Infrastructure et orchestration
 
@@ -118,7 +118,7 @@ devops-de-zero-a-la-pratique/
 ├── chapitre-08-dockerfile/
 ├── chapitre-09-compose/
 ├── chapitre-10-cicd/
-├── chapitre-11-github-actions/
+├── chapitre-11-gitlab-ci-cd/
 ├── chapitre-12-jenkins-sonarqube/
 ├── chapitre-13-terraform-ansible/
 ├── chapitre-14-kubernetes/
