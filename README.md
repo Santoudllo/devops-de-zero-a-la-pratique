@@ -89,11 +89,6 @@ Les travaux pratiques nécessitent un ordinateur capable d'exécuter un environn
 
 ## Projet fil rouge
 
-
-## Projet fil rouge
-
-## Projet fil rouge
-
 Tout au long du livre, le lecteur découvrira et mettra en pratique les outils DevOps à travers un projet concret : **SANTOULILA**.
 
 Ce projet servira de fil conducteur pédagogique pour apprendre à concevoir, développer, conteneuriser, automatiser, déployer et superviser une application dans un environnement professionnel.
