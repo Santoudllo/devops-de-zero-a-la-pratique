@@ -89,19 +89,34 @@ Les travaux pratiques nécessitent un ordinateur capable d'exécuter un environn
 
 ## Projet fil rouge
 
-Tout au long du livre, le lecteur découvrira les outils DevOps à travers un projet pratique : **SantouStore**, une plateforme de gestion commerciale.
 
-Le projet évoluera progressivement à travers plusieurs étapes :
+## Projet fil rouge
 
-- Développement d'une API.
-- Gestion du code avec Git.
-- Conteneurisation avec Docker.
-- Intégration d'une base PostgreSQL.
-- Automatisation des tests.
-- Construction de pipelines CI/CD.
-- Contrôle qualité avec SonarQube.
-- Déploiement sur Kubernetes.
-- Supervision avec Prometheus et Grafana.
+## Projet fil rouge
+
+Tout au long du livre, le lecteur découvrira et mettra en pratique les outils DevOps à travers un projet concret : **SANTOULILA**.
+
+Ce projet servira de fil conducteur pédagogique pour apprendre à concevoir, développer, conteneuriser, automatiser, déployer et superviser une application dans un environnement professionnel.
+
+Le projet évoluera progressivement à travers les différentes étapes du parcours :
+
+- **Conception de l'application** : comprendre les besoins, définir l'architecture et organiser le projet.
+- **Développement** : mettre en place le code source et les fonctionnalités de l'application.
+- **Gestion de versions** : utiliser Git et GitLab pour versionner le code et collaborer.
+- **Conteneurisation** : construire les images Docker et orchestrer les services avec Docker Compose.
+- **Gestion des données** : intégrer une base de données PostgreSQL.
+- **Intégration continue** : automatiser les tests et les vérifications du code.
+- **Qualité logicielle** : intégrer SonarQube pour analyser la qualité du code.
+- **CI/CD** : construire des pipelines automatisés avec GitLab CI/CD et Jenkins.
+- **Infrastructure as Code** : automatiser la création et la configuration de l'infrastructure avec Terraform et Ansible.
+- **Orchestration** : déployer l'application sur Kubernetes et gérer ses ressources avec Helm.
+- **GitOps** : découvrir le déploiement déclaratif et la synchronisation des environnements.
+- **Supervision et observabilité** : surveiller l'application et son infrastructure avec Prometheus et Grafana.
+
+À la fin du parcours, le lecteur aura suivi l'évolution de SANTOULILA depuis sa conception jusqu'à son déploiement et son exploitation dans un environnement industrialisé.
+
+**Objectif pédagogique :** apprendre chaque technologie en construisant progressivement un même projet, plutôt que de multiplier les exemples indépendants.
+
 
 ## Organisation du dépôt
 
